@@ -1,6 +1,6 @@
 # Jekyll configuration for Carabid (GitHub Pages + custom domain)
 title: Carabid
-description: "Enabling AI agents — without giving up privacy."
+description: "Secure your AI agents — without redesigning them."
 baseurl: ""
 url: "https://carabid.ai"
 
